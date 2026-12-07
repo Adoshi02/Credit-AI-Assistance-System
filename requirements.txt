@@ -1,0 +1,10 @@
+anthropic
+openai
+openpyxl
+pandas
+pdfplumber
+pydantic
+pytest
+python-docx
+python-dotenv
+streamlit

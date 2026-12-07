@@ -1,0 +1,45 @@
+SAMPLE DOCUMENT. Riverbend Foods Ltd is a fictional company created for testing this app.
+
+[Page 1]
+LOAN APPLICATION: Riverbend Foods Ltd
+
+Applicant: Riverbend Foods Ltd, a regional producer of packaged frozen meals founded in 2009.
+Headquarters and main plant: Millbrook. Second plant: Eastfield, opened in 2024.
+Employees: 410.
+Request: a 5-year term loan of 8,000,000 to refinance a revolving credit facility that matures
+in March 2026, and to fund a new packaging line at the Eastfield plant.
+Proposed security: first charge over the Eastfield plant and equipment.
+
+[Page 2]
+BUSINESS OVERVIEW
+
+Riverbend sells to supermarket chains and food-service distributors. In 2025 its largest
+customer, FreshMart, accounted for 38% of revenue (2023: 29%). The FreshMart supply contract
+is up for renewal in June 2026, and FreshMart has asked for price reductions of 4-6%.
+
+Ingredient and energy costs rose sharply in 2024 and 2025. Management says price increases
+to customers have lagged these costs by six to nine months, which compressed margins.
+
+The Eastfield plant ran at 55% of capacity in 2025, against a plan of 75%, because of
+equipment commissioning delays.
+
+[Page 3]
+FINANCING AND REPAYMENT HISTORY
+
+The company has an existing term loan with an outstanding balance of 14,200,000 and a
+revolving credit facility drawn at 9,000,000. In Q3 2025 the company asked its current lender
+for a waiver of its leverage covenant (maximum total debt / EBITDA of 5.0x), which was granted
+for one quarter.
+
+Two loan instalments in 2025 were paid 12 and 19 days late. Management says this was caused
+by delayed payments from a food-service distributor, which has since paid in full.
+
+[Page 4]
+MANAGEMENT AND OUTLOOK
+
+The founder, Dana Okafor, is CEO and owns 62% of the shares. A new CFO joined in January 2025
+after the previous CFO left in late 2024.
+
+Management forecasts 2026 revenue of 55,000,000 and EBITDA of 7,500,000, assuming the
+FreshMart contract is renewed on current terms and Eastfield reaches 80% utilisation.
+Management has offered a personal guarantee from the CEO for up to 2,000,000.

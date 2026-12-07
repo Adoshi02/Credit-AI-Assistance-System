@@ -1,0 +1,126 @@
+{
+  "statements": [
+    {
+      "period_end": "2024-03-31",
+      "filing_date": "2024-04-15",
+      "currency": "USD",
+      "source_document": "Q1_2024_10Q.pdf",
+      "confidence": "high",
+      "income_statement": {
+        "revenue": {
+          "label": "Revenue",
+          "line_items": [
+            {"label": "Product Revenue", "value": 1000000, "children": []},
+            {"label": "Service Revenue", "value": 500000, "children": []}
+          ],
+          "subtotal": 1500000
+        },
+        "cost_of_goods_sold": {
+          "label": "Cost of Goods Sold",
+          "line_items": [
+            {"label": "Direct Materials", "value": 400000, "children": []},
+            {"label": "Direct Labor", "value": 200000, "children": []}
+          ],
+          "subtotal": 600000
+        },
+        "gross_profit": 900000,
+        "operating_expenses": {
+          "label": "Operating Expenses",
+          "line_items": [
+            {"label": "Salaries", "value": 300000, "children": []},
+            {"label": "Rent", "value": 100000, "children": []},
+            {"label": "Marketing", "value": 50000, "children": []}
+          ],
+          "subtotal": 500000
+        },
+        "operating_income": 450000,
+        "other_income_expense": {
+          "label": "Other Income (Expense)",
+          "line_items": [
+            {"label": "Interest Income", "value": 10000, "children": []},
+            {"label": "Interest Expense", "value": -20000, "children": []}
+          ],
+          "subtotal": -10000
+        },
+        "net_income": 440000
+      },
+      "balance_sheet": {
+        "assets": {
+          "label": "Assets",
+          "line_items": [
+            {
+              "label": "Current Assets",
+              "value": 800000,
+              "children": [
+                {"label": "Cash", "value": 300000, "children": []},
+                {"label": "Accounts Receivable", "value": 250000, "children": []},
+                {"label": "Inventory", "value": 250000, "children": []}
+              ]
+            },
+            {
+              "label": "Property, Plant and Equipment",
+              "value": 500000,
+              "children": []
+            }
+          ],
+          "subtotal": 1400000
+        },
+        "liabilities": {
+          "label": "Liabilities",
+          "line_items": [
+            {
+              "label": "Current Liabilities",
+              "value": 400000,
+              "children": [
+                {"label": "Accounts Payable", "value": 200000, "children": []},
+                {"label": "Accrued Expenses", "value": 200000, "children": []}
+              ]
+            },
+            {
+              "label": "Long-term Debt",
+              "value": 300000,
+              "children": []
+            }
+          ],
+          "subtotal": 700000
+        },
+        "equity": {
+          "label": "Equity",
+          "line_items": [
+            {"label": "Common Stock", "value": 100000, "children": []},
+            {"label": "Retained Earnings", "value": 500000, "children": []}
+          ],
+          "subtotal": 600000
+        }
+      },
+      "cash_flow_statement": {
+        "operating": {
+          "label": "Operating Activities",
+          "line_items": [
+            {"label": "Net Income", "value": 440000, "children": []},
+            {"label": "Depreciation", "value": 50000, "children": []},
+            {"label": "Change in Working Capital", "value": -20000, "children": []}
+          ],
+          "subtotal": 470000
+        },
+        "investing": {
+          "label": "Investing Activities",
+          "line_items": [
+            {"label": "CapEx", "value": -100000, "children": []}
+          ],
+          "subtotal": -100000
+        },
+        "financing": {
+          "label": "Financing Activities",
+          "line_items": [
+            {"label": "Debt Repayment", "value": -50000, "children": []}
+          ],
+          "subtotal": -50000
+        },
+        "net_change_in_cash": 320000,
+        "cash_beginning": 300000,
+        "cash_end": 620000
+      }
+    }
+  ]
+}
